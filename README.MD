@@ -1,17 +1,33 @@
-# Simple UAE Accounts
+### Simple UAE Accounts
 
-A custom accounting product built on top of the Frappe Framework and ERPNext, specifically designed for SMEs in the United Arab Emirates.
+Simple UAE Accounts
 
-## Concept
-This project aims to deliver a "Manager.io-like" simplified user experience while leveraging the robust accounting, tax, permission, and reporting engine of ERPNext. It completely isolates businesses using Frappe's multi-tenant (one site per business) architecture.
+### Installation
 
-## Features
-*   Simple, minimal transaction forms.
-*   Fast data entry.
-*   UAE VAT compliant.
-*   Prepared for UAE E-Invoicing (Peppol PINT-AE).
-*   Automated PDF generation based on Frappe Print Formats.
-*   Data securely isolated per business client.
+You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
-## Development
-See `docs/DEPLOYMENT.md` for instructions on setting up the local environment using Docker and WSL2.
+```bash
+cd $PATH_TO_YOUR_BENCH
+bench get-app $URL_OF_THIS_REPO --branch develop
+bench install-app simple_uae_accounts
+```
+
+### Contributing
+
+This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+
+```bash
+cd apps/simple_uae_accounts
+pre-commit install
+```
+
+Pre-commit is configured to use the following tools for checking and formatting your code:
+
+- ruff
+- eslint
+- prettier
+- pyupgrade
+
+### License
+
+mit

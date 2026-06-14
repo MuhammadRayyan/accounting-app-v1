@@ -1,0 +1,17 @@
+# Frappe Bench
+development/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.DS_Store
+*.egg-info/
+.idea/
+.vscode/
+node_modules/
+dist/
+build/
